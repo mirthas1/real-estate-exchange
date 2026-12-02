@@ -1,0 +1,15 @@
+1.discription
+    - dynamic website real estate laravel php framework
+    - registered user only view and manage listings
+    - securuity
+2. functional
+    - registered page login or registeered
+        - fullname, email, pswrd, confirm pswrd
+        - validation of inputs
+        - no previouse account for email
+        - password need to be hashed with laravel
+        - error for wrong login
+        - pages can viewed by authenticated users
+        -logout
+    - listing of properties
+        -properties information
